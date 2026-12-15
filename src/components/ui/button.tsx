@@ -10,6 +10,7 @@ const buttonVariants = cva(
         default: "bg-blue-200 text-white hover:bg-blue-300",
         outline:
           "border border-gray-400 bg-gray-700 hover:border-blue-200 shadow-xs transition-colors duration-200 hover:text-blue-200 aria-expanded:bg-muted aria-expanded:text-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50",
+        primary: "bg-blue-200 text-white hover:bg-blue-300 rounded-full",
         secondary:
           "bg-gray-100 text-gray-800 hover:bg-blue-100 aria-expanded:bg-secondary aria-expanded:text-secondary-foreground rounded-full",
         ghost:
